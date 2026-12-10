@@ -1,0 +1,201 @@
+{
+  "spec_version": "bookkeepy-rates-package@1",
+  "package_id": "bnr-2026-12-10",
+  "source": {
+    "id": "bnr",
+    "name": "Banca Națională a României",
+    "url": "https://www.bnr.ro/23988-cursurile-pietei-valutare-in-format-xml",
+    "fetched_at": "2026-12-10T01:41:13Z"
+  },
+  "base_currency": "RON",
+  "date": "2026-12-10",
+  "kind": "full",
+  "rates": [
+    {
+      "currency": "AED",
+      "rate": "1.3406",
+      "multiplier": "1"
+    },
+    {
+      "currency": "AUD",
+      "rate": "3.2409",
+      "multiplier": "1"
+    },
+    {
+      "currency": "BRL",
+      "rate": "0.8624",
+      "multiplier": "1"
+    },
+    {
+      "currency": "CAD",
+      "rate": "3.4526",
+      "multiplier": "1"
+    },
+    {
+      "currency": "CHF",
+      "rate": "5.7536",
+      "multiplier": "1"
+    },
+    {
+      "currency": "CNY",
+      "rate": "0.7377",
+      "multiplier": "1"
+    },
+    {
+      "currency": "CZK",
+      "rate": "0.2188",
+      "multiplier": "1"
+    },
+    {
+      "currency": "DKK",
+      "rate": "0.7157",
+      "multiplier": "1"
+    },
+    {
+      "currency": "EGP",
+      "rate": "0.0910",
+      "multiplier": "1"
+    },
+    {
+      "currency": "EUR",
+      "rate": "5.3494",
+      "multiplier": "1"
+    },
+    {
+      "currency": "GBP",
+      "rate": "6.4126",
+      "multiplier": "1"
+    },
+    {
+      "currency": "HKD",
+      "rate": "0.6290",
+      "multiplier": "1"
+    },
+    {
+      "currency": "HUF",
+      "rate": "1.4520",
+      "multiplier": "100"
+    },
+    {
+      "currency": "IDR",
+      "rate": "0.0268",
+      "multiplier": "100"
+    },
+    {
+      "currency": "ILS",
+      "rate": "1.4964",
+      "multiplier": "1"
+    },
+    {
+      "currency": "INR",
+      "rate": "0.0532",
+      "multiplier": "1"
+    },
+    {
+      "currency": "ISK",
+      "rate": "3.9104",
+      "multiplier": "100"
+    },
+    {
+      "currency": "JPY",
+      "rate": "3.0528",
+      "multiplier": "100"
+    },
+    {
+      "currency": "KRW",
+      "rate": "0.3726",
+      "multiplier": "100"
+    },
+    {
+      "currency": "MDL",
+      "rate": "0.2655",
+      "multiplier": "1"
+    },
+    {
+      "currency": "MXN",
+      "rate": "0.2483",
+      "multiplier": "1"
+    },
+    {
+      "currency": "MYR",
+      "rate": "1.1911",
+      "multiplier": "1"
+    },
+    {
+      "currency": "NOK",
+      "rate": "0.4989",
+      "multiplier": "1"
+    },
+    {
+      "currency": "NZD",
+      "rate": "2.6669",
+      "multiplier": "1"
+    },
+    {
+      "currency": "PHP",
+      "rate": "0.0767",
+      "multiplier": "1"
+    },
+    {
+      "currency": "PLN",
+      "rate": "1.2032",
+      "multiplier": "1"
+    },
+    {
+      "currency": "RSD",
+      "rate": "0.0455",
+      "multiplier": "1"
+    },
+    {
+      "currency": "RUB",
+      "rate": "0.0596",
+      "multiplier": "1"
+    },
+    {
+      "currency": "SEK",
+      "rate": "0.4755",
+      "multiplier": "1"
+    },
+    {
+      "currency": "SGD",
+      "rate": "3.8054",
+      "multiplier": "1"
+    },
+    {
+      "currency": "THB",
+      "rate": "0.1451",
+      "multiplier": "1"
+    },
+    {
+      "currency": "TRY",
+      "rate": "0.0963",
+      "multiplier": "1"
+    },
+    {
+      "currency": "UAH",
+      "rate": "0.1089",
+      "multiplier": "1"
+    },
+    {
+      "currency": "USD",
+      "rate": "4.9235",
+      "multiplier": "1"
+    },
+    {
+      "currency": "XAU",
+      "rate": "598.9428",
+      "multiplier": "1"
+    },
+    {
+      "currency": "XDR",
+      "rate": "6.5862",
+      "multiplier": "1"
+    },
+    {
+      "currency": "ZAR",
+      "rate": "0.2822",
+      "multiplier": "1"
+    }
+  ],
+  "corrections_of": null
+}
