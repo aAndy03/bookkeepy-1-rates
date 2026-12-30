@@ -451,6 +451,16 @@
       "sha256": "cfa1bc70a2ae5eec68aa4227039b4d717717b7342457d8761a8f3c2f4d19a162",
       "size_bytes": 3590,
       "supersedes": null
+    },
+    {
+      "id": "bnr-2026-12-30",
+      "source": "bnr",
+      "kind": "full",
+      "date": "2026-12-30",
+      "file": "packages/bnr/2026-12-30.json",
+      "sha256": "afb30060a113d5c62cba2506454b0b82ef862fa708ec83d134b173dcbf448a3c",
+      "size_bytes": 3590,
+      "supersedes": null
     }
   ],
   "sources": [
