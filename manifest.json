@@ -471,6 +471,16 @@
       "sha256": "8c8f70d27097278b606db912f717ef14a94c38868bc33f1e2136465b759bde32",
       "size_bytes": 3590,
       "supersedes": null
+    },
+    {
+      "id": "bnr-2027-01-01",
+      "source": "bnr",
+      "kind": "full",
+      "date": "2027-01-01",
+      "file": "packages/bnr/2027-01-01.json",
+      "sha256": "06eba607807f5cf6b26e5c8ccbd7ce9103b65c5cf2f4c2230e912b0a413527fb",
+      "size_bytes": 3590,
+      "supersedes": null
     }
   ],
   "sources": [
